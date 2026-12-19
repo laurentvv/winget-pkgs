@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
 
 PackageIdentifier: LaurentVolff.Cuty-SSH
-PackageVersion: 0.11.5
+PackageVersion: 0.11.6
 PackageLocale: en-US
 Publisher: Laurent Volff
 PublisherUrl: https://github.com/laurentvv
@@ -26,8 +26,8 @@ Tags:
 - sysadmin
 - bastion
 - conpty
-ReleaseNotes: Bugfix release. The UI theme is pinned to dark, fixing white buttons on light-themed Windows systems. russh 0.66.2 rejects a zlib stream end inside a packet, and the VC++ runtime is statically linked since v0.11.4, so Cuty-SSH runs on clean Windows machines without the Visual C++ Redistributable.
-ReleaseNotesUrl: https://github.com/laurentvv/cuty-ssh/releases/tag/v0.11.5
+ReleaseNotes: Bugfix release. The sessions sidebar now keeps the width you drag it to, and dragging the divider fully to the left hides it (re-open via the Sessions button). The quick actions row sits centered under the title and the cockpit view got horizontal gutters. Static CRT since v0.11.4: no Visual C++ Redistributable required.
+ReleaseNotesUrl: https://github.com/laurentvv/cuty-ssh/releases/tag/v0.11.6
 InstallationNotes: Cuty-SSH installs per user, without administrator rights, and is available from the Start Menu.
 Documentations:
 - DocumentLabel: README

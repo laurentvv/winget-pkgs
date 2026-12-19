@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: LaurentVolff.Cuty-SSH
+PackageVersion: 0.11.6
+InstallerLocale: en-US
+InstallerType: wix
+Scope: user
+ProductCode: '{6BB96C35-F6AC-4225-BA08-B74D221CEEF1}'
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/laurentvv/cuty-ssh/releases/download/v0.11.6/cuty-ssh-v0.11.6-windows-x64.msi
+  InstallerSha256: 881C282B4ED3DCF2AB557D2B0394832D061217642BEAC6A49BFCA9629FF8D079
+ManifestType: installer
+ManifestVersion: 1.12.0
+ReleaseDate: 2026-12-19
