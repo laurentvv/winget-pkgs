@@ -26,7 +26,7 @@ Tags:
 - sysadmin
 - bastion
 - conpty
-ReleaseNotes: Bugfix release. The sessions sidebar now keeps the width you drag it to, and dragging the divider fully to the left hides it (re-open via the Sessions button). The quick actions row sits centered under the title and the cockpit view got horizontal gutters. Static CRT since v0.11.4: no Visual C++ Redistributable required.
+ReleaseNotes: Bugfix release. The sessions sidebar now keeps the width you drag it to, and dragging the divider fully to the left hides it (re-open via the Sessions button). The quick actions row sits centered under the title and the cockpit view got horizontal gutters. Static CRT since v0.11.4, no Visual C++ Redistributable required.
 ReleaseNotesUrl: https://github.com/laurentvv/cuty-ssh/releases/tag/v0.11.6
 InstallationNotes: Cuty-SSH installs per user, without administrator rights, and is available from the Start Menu.
 Documentations:
